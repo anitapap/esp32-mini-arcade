@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Mini arcade - patron 1:1</title>
+<style>
+@page { size: A4; margin: 0; }
+body { margin: 0; }
+svg { display: block; width: 210mm; height: 297mm; page-break-after: always; }
+text { font-family: sans-serif; }
+.cut { fill: none; stroke: #000; stroke-width: 0.4; }
+.hole { fill: none; stroke: #000; stroke-width: 0.4; }
+.dash { fill: none; stroke: #000; stroke-width: 0.3; stroke-dasharray: 2 1.5; }
+.cross { stroke: #000; stroke-width: 0.2; }
+.lbl { font-size: 4px; }
+.sm { font-size: 3px; }
+.big { font-size: 6px; font-weight: bold; }
+</style></head><body>
+
+<!-- ΣΕΛΙΔΑ 1: ΠΛΑΪΝΟ -->
+<svg viewBox="0 0 210 297">
+  <text class="big" x="20" y="22">ΠΛΑΪΝΟ - κόψε 2 κομμάτια</text>
+  <text class="sm" x="20" y="30">Τύπωσε σε A4 με κλίμακα 100% (Actual size), όχι "Fit to page"</text>
+  <polygon class="cut" points="30,250 30,190 110,175 125,85 115,55 180,55 180,250"/>
+  <text class="sm" x="33" y="222">μπροστά 60</text>
+  <text class="sm" x="72" y="193">κουμπιά 81</text>
+  <text class="sm" x="121" y="130">οθόνη 91</text>
+  <text class="sm" x="124" y="72">μαρκίζα 32</text>
+  <text class="sm" x="147" y="62" text-anchor="middle">πάνω 65</text>
+  <text class="sm" x="177" y="150" text-anchor="end">πίσω 195</text>
+  <text class="sm" x="105" y="246" text-anchor="middle">βάση 150</text>
+  <line class="cut" x1="30" y1="275" x2="80" y2="275"/>
+  <line class="cut" x1="30" y1="271" x2="30" y2="279"/>
+  <line class="cut" x1="80" y1="271" x2="80" y2="279"/>
+  <text class="lbl" x="85" y="276.5">= 50 mm (έλεγξέ το με χάρακα)</text>
+</svg>
+
+<!-- ΣΕΛΙΔΑ 2: ΠΙΣΩ + ΜΑΡΚΙΖΑ -->
+<svg viewBox="0 0 210 297">
+  <rect class="cut" x="20" y="15" width="170" height="195"/>
+  <text class="big" x="105" y="100" text-anchor="middle">ΠΙΣΩ 170 × 195</text>
+  <text class="sm" x="105" y="110" text-anchor="middle">βίδες ή βελκρό, για να ανοίγει</text>
+  <rect class="dash" x="99" y="191" width="12" height="8"/>
+  <text class="sm" x="105" y="188" text-anchor="middle">τρύπα USB 12×8</text>
+  <rect class="cut" x="20" y="225" width="170" height="32"/>
+  <text class="big" x="105" y="243" text-anchor="middle">ΜΑΡΚΙΖΑ 170 × 32</text>
+</svg>
+
+<!-- ΣΕΛΙΔΑ 3: ΒΑΣΗ + ΜΠΡΟΣΤΑ -->
+<svg viewBox="0 0 210 297">
+  <rect class="cut" x="20" y="15" width="170" height="150"/>
+  <text class="big" x="105" y="85" text-anchor="middle">ΒΑΣΗ 170 × 150</text>
+  <text class="sm" x="105" y="95" text-anchor="middle">εδώ κολλάει το ESP32, USB προς τα πίσω</text>
+  <rect class="cut" x="20" y="180" width="170" height="60"/>
+  <text class="big" x="60" y="212" text-anchor="middle">ΜΠΡΟΣΤΑ</text>
+  <text class="sm" x="60" y="220" text-anchor="middle">170 × 60</text>
+  <g class="hole">
+    <circle cx="124" cy="202" r="1.75"/><circle cx="132" cy="202" r="1.75"/><circle cx="140" cy="202" r="1.75"/><circle cx="148" cy="202" r="1.75"/><circle cx="156" cy="202" r="1.75"/>
+    <circle cx="124" cy="210" r="1.75"/><circle cx="132" cy="210" r="1.75"/><circle cx="140" cy="210" r="1.75"/><circle cx="148" cy="210" r="1.75"/><circle cx="156" cy="210" r="1.75"/>
+    <circle cx="124" cy="218" r="1.75"/><circle cx="132" cy="218" r="1.75"/><circle cx="140" cy="218" r="1.75"/><circle cx="148" cy="218" r="1.75"/><circle cx="156" cy="218" r="1.75"/>
+  </g>
+  <text class="sm" x="140" y="230" text-anchor="middle">τρύπες ηχείου Ø3.5</text>
+</svg>
+
+<!-- ΣΕΛΙΔΑ 4: ΚΟΥΜΠΙΑ + ΟΘΟΝΗ + ΠΑΝΩ -->
+<svg viewBox="0 0 210 297">
+  <rect class="cut" x="20" y="15" width="170" height="81"/>
+  <g class="hole">
+    <circle cx="65" cy="34" r="8"/><circle cx="65" cy="78" r="8"/>
+    <circle cx="43" cy="56" r="8"/><circle cx="87" cy="56" r="8"/>
+    <circle cx="138" cy="58" r="8"/><circle cx="165" cy="50" r="8"/>
+  </g>
+  <g class="cross">
+    <line x1="63" y1="34" x2="67" y2="34"/><line x1="65" y1="32" x2="65" y2="36"/>
+    <line x1="63" y1="78" x2="67" y2="78"/><line x1="65" y1="76" x2="65" y2="80"/>
+    <line x1="41" y1="56" x2="45" y2="56"/><line x1="43" y1="54" x2="43" y2="58"/>
+    <line x1="85" y1="56" x2="89" y2="56"/><line x1="87" y1="54" x2="87" y2="58"/>
+    <line x1="136" y1="58" x2="140" y2="58"/><line x1="138" y1="56" x2="138" y2="60"/>
+    <line x1="163" y1="50" x2="167" y2="50"/><line x1="165" y1="48" x2="165" y2="52"/>
+  </g>
+  <text class="sm" x="65" y="45" text-anchor="middle">UP</text>
+  <text class="sm" x="65" y="89" text-anchor="middle">DOWN</text>
+  <text class="sm" x="43" y="67" text-anchor="middle">L</text>
+  <text class="sm" x="87" y="67" text-anchor="middle">R</text>
+  <text class="sm" x="138" y="69" text-anchor="middle">B</text>
+  <text class="sm" x="165" y="61" text-anchor="middle">A</text>
+  <rect class="dash" x="108.5" y="17.5" width="13" height="13"/>
+  <rect class="dash" x="123.5" y="17.5" width="13" height="13"/>
+  <rect class="dash" x="138.5" y="17.5" width="13" height="13"/>
+  <text class="sm" x="160" y="26">SEL/START/MENU</text>
+  <text class="sm" x="105" y="101" text-anchor="middle">↓ ΜΠΡΟΣΤΑ (πλευρά παίκτη) - ΚΟΥΜΠΙΑ 170 × 81</text>
+
+  <rect class="cut" x="20" y="108" width="170" height="91"/>
+  <rect class="dash" x="76" y="131.5" width="58" height="44"/>
+  <text class="sm" x="105" y="127" text-anchor="middle">παράθυρο οθόνης 58 × 44 (μέτρησε πρώτα την οθόνη σου)</text>
+  <text class="lbl" x="105" y="192" text-anchor="middle">ΟΘΟΝΗ 170 × 91</text>
+
+  <rect class="cut" x="20" y="212" width="170" height="65"/>
+  <text class="big" x="105" y="248" text-anchor="middle">ΠΑΝΩ 170 × 65</text>
+</svg>
+
+</body></html>
